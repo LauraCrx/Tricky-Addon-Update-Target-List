@@ -1,6 +1,6 @@
 import './webview.scss'
 
-const MIN_ANDROID_WEBVIEW_VERSION = 120
+const MIN_ANDROID_WEBVIEW_VERSION = 110
 export const UPDATE_URL = 'https://play.google.com/store/apps/details?id=com.google.android.webview'
 
 interface NavigatorUAData {
